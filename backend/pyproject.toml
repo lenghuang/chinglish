@@ -1,0 +1,16 @@
+[project]
+name = "backend"
+version = "0.1.0"
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "openai",
+  "supabase",
+  "python-dotenv",
+  "httpx",
+  "pytest",
+]
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I"]
